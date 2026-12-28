@@ -1,0 +1,15 @@
+name,price,temp,mood,mood2,contains,emoji
+Mango Chilli Fizz,180,cold,adventurer,energetic,sugar acidic,🥭
+Kokum Spark,140,cold,adventurer,calm,acidic,🍷
+Mint Lime Soda,110,cold,adventurer,energetic,sugar acidic,🍋
+Hazelnut Mocha,220,hot,cozy,adventurer,sugar caffeine dairy nuts acidic,☕
+Masala Chai,80,hot,cozy,calm,sugar caffeine dairy,🫖
+Turmeric Oat Latte,170,hot,cozy,calm,none,🌼
+Cumin Fennel Infusion,90,hot,cozy,calm,none,🌿
+Cold Brew,190,cold,energetic,adventurer,caffeine acidic,🧊
+Iced Matcha Oat,230,cold,energetic,calm,caffeine,🍵
+Banana Almond Smoothie,210,cold,energetic,cozy,sugar nuts,🍌
+Tender Coconut Cooler,120,cold,energetic,calm,none,🥥
+Chamomile Tea,130,hot,calm,cozy,none,🌼
+Cucumber Basil Cooler,150,cold,calm,adventurer,none,🥒
+Rose Lassi,140,cold,calm,cozy,sugar dairy,🌹
